@@ -1,0 +1,93 @@
+/* Basic light theme (default) */
+:root {
+    --bg-color: #f4f4f4;
+    --text-color: #333;
+    --container-bg: #fff;
+    --border-color: #ddd;
+    --task-item-bg: #f9f9f9;
+    --button-primary: #007bff;
+    --button-primary-hover: #0069d9;
+    --button-active: #0056b3;
+    --button-add: #28a745;
+    --button-add-hover: #218838;
+    --button-delete: #dc3545;
+    --button-complete: #28a745;
+    --button-edit: #ffc107;
+    --completed-text-color: #888;
+}
+
+/* Dark theme */
+body.dark-theme {
+    --bg-color: #333;
+    --text-color: #f4f4f4;
+    --container-bg: #444;
+    --border-color: #555;
+    --task-item-bg: #555;
+    --button-primary: #0056b3;
+    --button-primary-hover: #003f80;
+    --button-active: #002c5c;
+    --button-add: #218838;
+    --button-add-hover: #1e7e34;
+    --button-delete: #c82333;
+    --button-complete: #218838;
+    --button-edit: #e0a800;
+    --completed-text-color: #bbb;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.container {
+    background-color: var(--container-bg);
+}
+
+#task-input {
+    border: 1px solid var(--border-color);
+}
+
+#task-form button {
+    background-color: var(--button-add);
+}
+
+#task-form button:hover {
+    background-color: var(--button-add-hover);
+}
+
+.filters button {
+    background-color: var(--button-primary);
+}
+
+.filters button.active {
+    background-color: var(--button-active);
+}
+
+.filters button:hover:not(.active) {
+    background-color: var(--button-primary-hover);
+}
+
+#task-list li {
+    background-color: var(--task-item-bg);
+    border: 1px solid var(--border-color);
+}
+
+#task-list li.completed span {
+    color: var(--completed-text-color);
+}
+
+#task-list li .delete-btn {
+    color: var(--button-delete);
+}
+
+#task-list li .complete-btn {
+    color: var(--button-complete);
+}
+
+#task-list li .edit-btn {
+    color: var(--button-edit);
+}
+
+.task-stats {
+    border-top: 1px solid var(--border-color);
+}
